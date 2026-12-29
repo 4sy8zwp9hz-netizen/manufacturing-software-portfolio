@@ -6,7 +6,7 @@
 
 ## Quality Engineering, Manufacturing Analytics & Digital Operations
 
-As a Staff Engineer in semiconductor manufacturing, I use data to investigate yield losses, evaluate reliability, and guide engineering follow-up. I also build the software that makes this work repeatable and usable by engineers, technicians, and operations teams.
+As a Staff Quality and Data Engineer in semiconductor manufacturing, I use data to investigate yield losses, evaluate reliability, and guide engineering follow-up. I also build the software that makes this work repeatable and usable by engineers, technicians, and operations teams.
 
 Two flagship systems support this work. The **Manufacturing Yield Platform** connects process, wafer, and chip yield with the manufacturing history behind each result. The **Manufacturing Application Platform** delivers engineering tools through shared browser access and centrally managed operation.
 
