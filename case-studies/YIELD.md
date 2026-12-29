@@ -16,15 +16,15 @@ This flagship provides the analytical foundation. The [Manufacturing Application
 
 ## Data scale
 
-The November 4, 2026 production snapshot supports three different investigation questions:
+The yield and inspection figures reflect the November 4, 2026 production snapshot. The test measurement count is as of December 29, 2026.
 
 | Engineering question | Evidence available |
 |---|---|
 | Where did yield change, and which wafers were affected? | **430,000+ prepared process-yield records across 17,000+ distinct wafers**, with pass/fail quantities by stage, work order, and reporting day. |
 | Has this inspection pattern appeared before? | **34 consecutive months of inspection history** (January 2024 through October 2026), covering more than 31 million chip-inspection records. |
-| What did testing show for the selected population? | **600M+ stored numeric test-parameter values** behind the yield summaries. The dashboard retrieves the relevant detail for the selected wafers rather than loading the entire history. |
+| What did testing show for the selected population? | **900M+ stored test measurements** across active and retained historical records. The dashboard retrieves the relevant detail for the selected wafers rather than loading the entire history. |
 
-The test figure is a conservative count of populated measurement fields in current captures, excluding identifiers and superseded captures. A test record can contain several values, so 600M+ does not mean 600M tests or chips. The 34 months describe inspection coverage, not how long the application has been running. The public demo uses a smaller, synthetic dataset.
+Each measurement is a numeric value. A single test record can contain several values, so the total counts measurements, not tests or chips. The 34 months describe inspection coverage, not how long the application has been running. The public demo uses a smaller, synthetic dataset.
 
 ## How the system evolved
 

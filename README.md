@@ -14,7 +14,7 @@ Start with the investigations to see how I turn manufacturing questions into evi
 
 ## At a glance
 
-- **Yield investigations:** Engineers can trace yield shifts across 17,000+ wafers using 430,000+ prepared process-yield records, **34 months of inspection history**, and **600M+ stored test-parameter values** (November 4, 2026 snapshot).
+- **Yield investigations:** Engineers can trace yield shifts across 17,000+ wafers using 430,000+ prepared process-yield records and **34 months of inspection history** (November 4, 2026 snapshot). As of December 29, 2026, the platform held **900M+ stored test measurements** across active and retained historical records.
 - **Shared use:** In November 2026, the platform logged **3,462 app opens and reloads** and **429 distinct client IPs**.
 - **End-to-end ownership:** manufacturing problem definition, data analysis, software development, validation, rollout, and ongoing support.
 
