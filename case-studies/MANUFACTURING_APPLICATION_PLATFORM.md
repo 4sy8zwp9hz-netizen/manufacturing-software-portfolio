@@ -48,20 +48,12 @@ still determines what to investigate or change. [Read the process analytics case
 
 ## Measured use
 
-The two hosts recorded **6,136 application page opens and reloads in about eight
-weeks**, from September 11 through November 6, 2026. **3,270 of those opens
-occurred in October.** This is page-open activity, not a count of people or
-completed workflows.
+In November 2026, the platform logged **3,462 app opens and reloads** and
+**429 distinct client IPs** across both hosts. Opens measure activity, not
+completed workflows. Each recorded IP address counted once across both hosts.
+Addresses can be shared or change over time, so they do not count unique users.
 
-Client IP tracking began October 16, later than page-open tracking. From then
-through November 6, the logs recorded **339 distinct client IPs**, counting each
-address once across both hosts. A network address can be shared or change over
-time, so this is not a count of unique users or employees.
-
-![Weekly cumulative totals through November 6, 2026: 6,136 app opens and reloads, and 339 distinct client IPs. Client IP tracking began October 16.](../assets/hosted-platform-usage.svg)
-
-*Weekly aggregate snapshots, ending November 6. The shaded interval shows when
-client IPs were not tracked, not a period of zero usage.*
+![Cumulative November 2026 usage: 3,462 app opens and reloads and 429 distinct client IPs.](../assets/hosted-platform-usage.svg)
 
 The practical value is a common place to investigate yield, inspect process and
 WIP status, prepare shift handoff, record maintenance, and manage requests. The

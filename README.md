@@ -15,7 +15,7 @@ Start with the investigations to see how I turn manufacturing questions into evi
 ## At a glance
 
 - **Yield investigations:** Engineers can trace yield shifts across 17,000+ wafers using 430,000+ prepared process-yield records, **34 months of inspection history**, and **600M+ stored test-parameter values** (November 4, 2026 snapshot).
-- **Shared use:** **6,136 app opens and reloads in about eight weeks**, including **3,270 in October 2026**. The logs recorded **339 distinct client IPs** from October 16 through November 6.
+- **Shared use:** In November 2026, the platform logged **3,462 app opens and reloads** and **429 distinct client IPs**.
 - **End-to-end ownership:** manufacturing problem definition, data analysis, software development, validation, rollout, and ongoing support.
 
 [Data scale and scope](case-studies/YIELD.md#data-scale) · [Usage measurement](case-studies/MANUFACTURING_APPLICATION_PLATFORM.md#measured-use)
@@ -65,7 +65,7 @@ I built and operate a shared manufacturing software platform that brings enginee
 
 Browser access replaces individual application installs and local version management. Two hosts share application workloads, with a manual failover mode for running the portal on a surviving host.
 
-From October 16 through November 6, 2026, the platform recorded **339 distinct client IPs** across both hosts. That counts observed network addresses, not individual people.
+In November 2026, the platform recorded **429 distinct client IPs** across both hosts. That counts observed network addresses, not individual people.
 
 [![Stat Tools synthetic demo: select a process, equipment, and dates to compare wafer measurements](assets/platform-stat-tools.jpg)](https://engineering-workspace-demo.holykungfu.chatgpt.site/#stats)
 
